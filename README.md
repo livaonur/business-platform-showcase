@@ -53,3 +53,29 @@ Currently in active development.
 The main application repository is private due to the project's commercial objectives.
 
 This public repository serves as a professional portfolio showcasing the project's functionality, development progress and technical approach.
+
+## Application Screenshots
+
+### Login & Authentication
+![Login](Login.png)
+
+### Business Dashboard
+![Dashboard](dashboard.png)
+
+### New Reservation
+![New Reservation](new-reservation.png)
+
+### Reservation Tracking
+![Reservation Tracking](Reservation-tracking.png)
+
+### Financial Management
+![Financial Management](finance-management.png)
+
+### Employee & Payroll Management
+![Employee Payroll](Employee-payroll.png)
+
+### Customer Management
+![Customer Management](customer-management.png)
+
+### Business Settings
+![Business Settings](business-settings.png)
